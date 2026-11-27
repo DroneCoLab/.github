@@ -1,14 +1,12 @@
 # DroneCoLab
 
-> 🚧 This organization is just getting started. More information coming soon.
-
-DroneCoLab is a home for collaborative work on small uncrewed aerial systems (sUAS):
-software, tools, and research infrastructure for drones.
+We are in the planning stages of releasing our entire drone ecosystem as open source.
+**Stand by for further news.**
 
 ## Projects
 
-- **[TheDroneLab](https://github.com/DroneCoLab/TheDroneLab)**: *(description coming soon)*
+- **[The Drone Lab](https://dronecolab.github.io/TheDroneLab/)**: teaching software engineering in the age of AI, with drones. *Coming soon.*
 
-## Get involved
+---
 
-*(Details on contributing and contact information coming soon.)*
+Developed at the University of Notre Dame.
